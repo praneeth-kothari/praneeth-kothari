@@ -36,6 +36,10 @@ Includes shared task context, tool bindings, an explicit review loop and determi
 
 Selenium WebDriver 4, Java 17, Cucumber BDD, JUnit 5, Allure reporting — 15 UI user journeys + 5 REST Assured API tests. Jenkins pipeline with Allure report, preflight setup checker, Page Object Model.
 
+### [Playwright Accessibility (a11y) Suite](https://github.com/praneeth-kothari/playwright-a11y-suite)
+
+WCAG 2.0 / 2.1 / 2.2 (Level A & AA) accessibility automation with Playwright + TypeScript + axe-core — severity-based build gating, red-box violation screenshots, keyboard navigation assertions, dynamic sitemap crawling, consolidated Excel-ready CSV exports, and CI reporting via GitHub Actions (self-updating PR comments + job summaries), Azure DevOps and Jenkins.
+
 ### [Portfolio](https://praneeth-kothari.github.io)
 
 Single-page portfolio with project details, capability grid and experience timeline.
