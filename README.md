@@ -1,8 +1,11 @@
 # Praneeth Kumar Kothari
 
 [![Role](https://img.shields.io/badge/role-Automation_Architect_%2F_Lead-blue)](https://github.com/praneeth-kothari)
+
 [![Frameworks](https://img.shields.io/badge/framework-Playwright_%2F_WebdriverIO_%2F_Selenium_%2F_TypeScript-green)](https://github.com/praneeth-kothari)
+
 [![Focus](https://img.shields.io/badge/focus-Agentic_AI_%C2%B7_RAG_%C2%B7_MCP_%C2%B7_Self_Healing-purple)](https://github.com/praneeth-kothari)
+
 [![13+ years](https://img.shields.io/badge/experience-13+_years_QE-orange)](https://github.com/praneeth-kothari)
 
 **AI Quality Architect** — building agentic AI and multi-agent workflows for quality engineering.
