@@ -68,13 +68,22 @@ Single-page portfolio with project details, capability grid and experience timel
 
 ## 📊 Quality Engineering & Automation Metrics
 
-- **Speed:** time-to-feedback · regression cycle time · CI/CD pipeline throughput
-- **Stability:** flakiness rate · false-positive rate · quarantine health
-- **Quality Signal:** escaped-defect (leakage) rate · pre-release detection rate
-- **Coverage Quality:** risk-based automation coverage across UI, API, and native layers
-- **Economics:** automation ROI · maintenance effort per release · AI-assisted authoring savings
+| Dimension | What I track |
+|---|---|
+| ⚡ **SPEED** | Time-to-feedback · Regression cycle time · CI/CD pipeline throughput |
+| 🎯 **STABILITY** | Flakiness rate · False-positive rate · Quarantine health |
+| 🔍 **QUALITY SIGNAL** | Escaped-defect (leakage) rate · Pre-release detection rate |
+| 🧭 **COVERAGE QUALITY** | Risk-based automation coverage across UI, API, and native layers |
+| 💰 **ECONOMICS** | Automation ROI · Maintenance effort per release · AI-assisted authoring savings |
 
-📈 **Moved in production:** flakiness −20% · regression 6h → 3h · cross-browser execution +25% · authoring & maintenance effort −20–25% with AI-assisted QE
+### 📈 Moved in production
+
+| Outcome | Result |
+|---|---|
+| **Flakiness** | −20% |
+| **Regression cycle time** | 6h → 3h |
+| **Cross-browser execution** | +25% faster |
+| **Authoring & maintenance effort** | −20–25% with AI-assisted QE |
 
 ---
 
