@@ -68,7 +68,13 @@ Single-page portfolio with project details, capability grid and experience timel
 
 ## 📊 What I measure
 
-Automation coverage · flakiness rate · time-to-feedback · regression cycle time · defect leakage · automation ROI
+- **Speed** — time-to-feedback · regression cycle time · pipeline throughput
+- **Stability** — flakiness rate · false-positive rate · quarantine health
+- **Quality signal** — escaped-defect (leakage) rate · pre-release detection rate
+- **Economics** — automation ROI · maintenance effort per release · AI-assisted authoring savings
+- **Coverage quality** — risk-based coverage across UI / API / native layers
+
+📈 **Moved in production:** flakiness −20% · regression 6h → 3h · cross-browser execution +25% · authoring & maintenance effort −20–25% with AI-assisted QE
 
 ---
 
