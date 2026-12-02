@@ -87,4 +87,8 @@ Single-page portfolio with project details, capability grid and experience timel
 
 ---
 
-📧 [praneethk.automation@gmail.com](mailto:praneethk.automation@gmail.com) · [LinkedIn](https://www.linkedin.com/in/praneethkothari) · [Portfolio](https://praneeth-kothari.github.io)
+<div align="center">
+
+📧 [praneethk.automation@gmail.com](mailto:praneethk.automation@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/praneethkothari) &nbsp;·&nbsp; [Portfolio](https://praneeth-kothari.github.io)
+
+</div>
