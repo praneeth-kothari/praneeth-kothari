@@ -40,6 +40,14 @@ Selenium WebDriver 4, Java 17, Cucumber BDD, JUnit 5, Allure reporting — 15 UI
 
 WCAG 2.0 / 2.1 / 2.2 (Level A & AA) accessibility automation with Playwright + TypeScript + axe-core — severity-based build gating, red-box violation screenshots, keyboard navigation assertions, dynamic sitemap crawling, consolidated Excel-ready CSV exports, and CI reporting via GitHub Actions (self-updating PR comments + job summaries), Azure DevOps and Jenkins.
 
+### [WebdriverIO Cross-Surface Automation Suite](https://github.com/praneeth-kothari/webdriverio-automation-suite)
+
+WebdriverIO v10 + TypeScript running one codebase across desktop UI (Chrome / Firefox / Edge), mobile-web device emulation (Pixel 7 viewport + user agent), and native Android & iOS via Appium — UiAutomator2 against the built-in Android Settings app on a GitHub-hosted KVM-accelerated emulator (API 34) with live boot diagnostics, and XCUITest on a macOS simulator. Hardened CI: browser matrix, emulator lifecycle with software-emulation fallback, dynamic device-serial binding, per-job Allure uploads, and a manual debug workflow for deep troubleshooting.
+
+### [Selenium 4 Enterprise Framework](https://github.com/praneeth-kothari/selenium4-enterprise-framework)
+
+Enterprise Selenium 4 + TestNG platform with method-level parallel execution and a production-grade API layer: central ApiClient with retry, circuit-breaker and token-refresh filters, thread-safe token caching, and JSON-schema-validated data providers — delivered cloud-natively via Selenium Grid 4, Docker, Kubernetes, BrowserStack, Sauce Labs and LambdaTest with Allure reporting.
+
 ### [Portfolio](https://praneeth-kothari.github.io)
 
 Single-page portfolio with project details, capability grid and experience timeline.
@@ -49,10 +57,10 @@ Single-page portfolio with project details, capability grid and experience timel
 | Category | Tools & Technologies |
 |----------|-------------------|
 | **Languages** | TypeScript, JavaScript, Python, Java, SQL |
-| **Test frameworks** | Playwright, Selenium WebDriver, Cucumber BDD, REST Assured, TestNG, JUnit 5 |
+| **Test frameworks** | Playwright, WebdriverIO, Selenium WebDriver, Appium (UiAutomator2 / XCUITest), Cucumber BDD, REST Assured, TestNG, JUnit 5 |
 | **AI & Agentic** | Cursor, Kiro, GitHub Copilot, Claude Agents, Prompt Engineering, Context Design, Healenium |
 | **CI/CD** | Jenkins, GitHub Actions, Azure DevOps, GitLab CI |
-| **Cloud & containers** | GCP, Docker, distributed parallel grids, Azure SQL, Cloud Storage |
+| **Cloud & containers** | GCP, Docker, Kubernetes, distributed parallel grids, Azure SQL, Cloud Storage |
 | **API & auth** | REST, GraphQL, JSON-schema contracts, OAuth 2.0, Bearer, Basic, NTLM |
 | **Test management** | JIRA, TestRail, Zephyr, Rally, Allure |
 | **Databases** | Oracle, MySQL, SQL Server, Azure SQL |
